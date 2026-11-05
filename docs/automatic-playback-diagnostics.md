@@ -50,6 +50,65 @@ log/exit/result bundle. These private local artifacts are ignored by Git.
 
 ## Privacy and ownership evidence
 
+### PostHog operational follow-up — 6 November 2026 (Sydney)
+
+PostHog is an explicitly approved destination option, but this follow-up could
+not establish usable API access. **No PostHog project was created or configured;
+no capture or authoritative event readback occurred.** Release and Debug still
+compile the existing Loki destination above. This documentation update does not
+make automatic collection operational or change the delivered build.
+
+`pa-memory` found historical BookOrbit cloud project 343535 (US) and a note that
+its Google SSO browser session worked, while personal API-key creation did not
+complete. That source file has since disappeared; its indexed record is stale
+evidence, not live organization access. A scoped owned Frame Control configuration
+also contains a capture-only integration, not an admin credential. Neither
+product's project or capture key was reused.
+
+The available 1Password service account successfully listed metadata in Apps,
+Common Web, Agents, Domains and Cloud stuff, Networking and Servers, and LastPass
+Import (293 items total). None had a PostHog title or URL. This limited scan does
+not establish absence from other vaults, generic items, or Private. No secret
+fields were read. This harness exposes no PostHog connector, PostHog environment
+credential, or PostHog entry in the inspected standard agent/MCP configurations.
+An unauthenticated `GET https://us.posthog.com/api/organizations/` returned HTTP
+401. Organization ID, membership, existing-plan eligibility, DuoTwitch project
+identity and event-query permission therefore remain unverified. No browser,
+cookie extraction, private-vault grant or account signup was attempted.
+
+The concrete prerequisite is headless API access to Alex's existing PostHog
+organization: permission to inspect it, create/use a properly named **DuoTwitch
+Diagnostics** project on its existing/free plan, and query that exact project's
+events. Alternatively, provision that project separately and provide its region,
+project ID, public capture key and a protected project-query credential. Keep
+administrative/query credentials in protected agent access; only the public
+capture key may enter app configuration. A GUI-only login needs a separate
+authorized access task and cannot unblock this API-only worker.
+
+After access exists, change only the destination envelope/acknowledgement and
+disclosure around the existing typed projection, bounded queue and HTTP transport.
+Preserve each record's timestamp and stable deduplication identity across retries
+and relaunch; use a provider-valid `$insert_id` and only ephemeral run identity if
+required. Do not add an analytics SDK, persistent identity, autocapture or replay.
+Require both synthetic nonprivate capture acceptance and an authenticated query
+that returns the exact inserted event in the exact DuoTwitch project before
+claiming storage. Local export must remain independent.
+
+The safest scoped owned-network alternative is a separately authorized capacity
+increase for the existing network-observability Loki volume, sufficient to cross
+its current WAL threshold with operating headroom, followed by synthetic HTTP
+204 and exact query readback. The earlier approximately 80.6 GiB shortfall is
+historical and must be remeasured by that owner. This follow-up made no SSH,
+Loki/Serve change or restart, shared-data deletion, threshold bypass, alternate
+port-3105 use, or duplicate receiver deployment.
+
+Sanitized access evidence, the HTTP 401 receipt, the explicitly **not attempted**
+synthetic capture/readback receipt, source hashes, focused test log/exit and
+handoff are in ignored `build/verification/operational-diagnostics/`. The unchanged
+Foundation suite passed **15 XCTest cases, zero failures, actual exit 0** using
+fakes/intercept-all URLProtocol; it provides no live collection or phone proof.
+The parent retains full signed testing, fresh independent review and delivery.
+
 The prior-work lookup found other apps’ PostHog integrations but no suitable
 DuoTwitch project; this partial result does not prove no other receiver exists.
 Portfolio validation passed; its current capability catalogue has no generic

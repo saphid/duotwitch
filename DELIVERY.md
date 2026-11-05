@@ -55,6 +55,16 @@ then pass synthetic write/readback, before claiming working automatic collection
 The physical phone’s tailnet access and any iOS permission remain unverified.
 See [implementation and prerequisite details](docs/automatic-playback-diagnostics.md).
 
+The API-only PostHog follow-up on 6 November (Sydney) found historical owned
+integrations but no usable headless organization/project API credential in its
+scoped checks. The organization metadata endpoint returned HTTP 401 without
+authentication. No DuoTwitch PostHog project, synthetic capture, event readback or
+app destination change was made. PostHog remains an approved option pending
+existing-organization API access (including exact project event-query access).
+The unchanged Foundation suite passed 15 XCTest cases, zero failures, exit 0.
+Private follow-up evidence is in `build/verification/operational-diagnostics/`;
+it does not change the current TestFlight or establish working collection.
+
 ## Previous internal TestFlight — diagnostics-only build
 
 **0.1.0 (202611052215)** is available for existing internal testers. Apple API
